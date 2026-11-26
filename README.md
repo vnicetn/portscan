@@ -4,6 +4,9 @@
 
 Требуется Go 1.25.5. Внешних зависимостей нет.
 
+<img width="1710" height="1112" alt="Screenshot 2026-11-26 at 14 23 08" src="https://github.com/user-attachments/assets/f4722866-f8a8-40c9-8c38-49022c854aa4" />
+
+
 ## Использование
 
 ```go
